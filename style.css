@@ -1,0 +1,134 @@
+/*
+	font sizes: 12px, 14px, 16px, 18px, 20px, 24px, 30px, 36px, 48px, 60px, 72px
+	distances: 4px, 8px, 12px, 16px, 24px, 32px, 48px, 64px, 96px, 128px, 192px, 256px, 384px, 512px, 640px, 768px, 960px, 1200px
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --purple1: #fefcfe;
+    --purple2: #fbf7fe;
+    --purple3: #f7edfe;
+    --purple4: #f2e2fc;
+    --purple5: #ead5f9;
+    --purple6: #e0c4f4;
+    --purple7: #d1afec;
+    --purple8: #be93e4;
+    --purple9: #8e4ec6;
+    --purple10: #8347b9;
+    --purple11: #8145b5;
+    --purple12: #60328a;
+    --purple13: #402060;
+    --gray1: #fdfcfd;
+    --gray2: #faf9fb;
+    --gray3: #f2eff3;
+    --gray4: #eae7ec;
+    --gray5: #e3dfe6;
+    --gray6: #dbd8e0;
+    --gray7: #d0cdd7;
+    --gray8: #bcbac7;
+    --gray9: #8e8c99;
+    --gray10: #84828e;
+    --gray11: #65636d;
+    --gray12: #434149;
+    --gray13: #211f26;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-weight: normal;
+    font-style: normal;
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+body {
+    font-family: Inter;
+}
+
+header {
+    background-color: var(--purple12);
+    text-align: center;
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+
+header h1 {
+    color: white;
+    font-weight: 900;
+    font-size: 48px;
+}
+
+header p {
+    color: var(--purple4);
+    font-weight: 700;
+    font-size: 36px;
+}
+
+section {
+    color: var(--gray12);
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+section > * {
+    width: 80vw;
+    max-width: 65ch;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 16px;
+}
+
+section:nth-child(2n) {
+    background-color: var(--purple6);
+    color: var(--purple12);
+}
+
+section h2 {
+    color: var(--gray13);
+    font-weight: 800;
+    font-size: 30px;
+}
+
+section li {
+    margin-bottom: 8px;
+}
+
+section strong {
+    font-weight: 600;
+}
+
+.top {
+    text-align: center;
+}
+
+.top-info, .top-info a {
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.ctas {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.ctas a {
+    display: block;
+    background-color: var(--purple11);
+    color: white;
+    padding: 8px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.ctas a:hover {
+    background-color: var(--purple12);
+}
