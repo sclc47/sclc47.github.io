@@ -80,7 +80,7 @@ section {
 
 section > * {
     width: 80vw;
-    max-width: 65ch;
+    max-width: 768px;
     margin-left: auto;
     margin-right: auto;
     margin-bottom: 16px;
